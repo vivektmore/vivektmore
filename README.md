@@ -1,33 +1,41 @@
-# Hi, I'm Vivek
+# Vivek More
 
-**I build AI assistants and agents that work with real business systems: they answer from your data, take actions safely, and hand over to a person when they should.**
+AI & Backend Engineer building production-ready AI agents, MCP servers, RAG systems, and enterprise integrations on Azure, Python, and Java/Spring.
 
-## What I can build for you
+## Featured Projects
 
-### AI phone agents
-**[Voice Receptionist](https://github.com/vivektmore/voice-receptionist)** answers calls for a dental clinic. It books, moves and cancels appointments, answers questions about hours and insurance, and passes the caller to the front desk with a written summary.
+### [Swanvik Policy Desk (`policydesk-rag`)](https://github.com/vivektmore/policydesk-rag)
+Document Q&A assistant that answers strictly from grounded company policies, cites exact sources, and refuses when the answer isn't there—with measured RAG evaluation scores.
+[Watch walkthrough](https://youtu.be/glAZVies8Yc)
 
-▶ [Watch a full call (4 min)](https://youtu.be/uwOzZGRUCAo) · Python, Azure AI Voice Live, Azure Communication Services
+### [Store Ops MCP (`storeops-mcp`)](https://github.com/vivektmore/storeops-mcp)
+Model Context Protocol (MCP) server connecting Claude and AI assistants to an e-commerce Postgres database with scoped read/write keys, two-step confirmation for returns and cancellations, MCP tool annotations, and an append-only audit log.
+[Watch walkthrough](https://youtu.be/snALk-nr5Ag)
 
-### AI assistants connected to your systems (MCP servers)
-**[Store Ops MCP](https://github.com/vivektmore/storeops-mcp)** lets Claude and other AI assistants handle support tickets for an online store: look up orders, check stock, and process returns and cancellations. Returns and cancellations need a person's confirmation, and tool calls are written to an audit log.
+### [Voice Receptionist (`voice-receptionist`)](https://github.com/vivektmore/voice-receptionist)
+AI phone receptionist for a dental clinic that answers clinic questions, checks real-time slots, books/moves/cancels appointments by voice, and hands urgent calls off to front-desk staff with a structured summary.
+[Watch walkthrough](https://youtu.be/uwOzZGRUCAo)
 
-▶ [Watch two tickets being handled (2.5 min)](https://youtu.be/snALk-nr5Ag) · Python, MCP SDK, Postgres
+### [Swanvik Ticket Triage (`ticket-triage`)](https://github.com/vivektmore/ticket-triage)
+Java 21 / Spring Boot 4 / Spring AI support ticket triage service with deterministic P1 safety guardrails, keyword-rules fallback, PostgreSQL audit logging, an Agent Queue Console UI, and Azure Container Apps Terraform deployment.
 
-### Assistants that answer from your documents (RAG)
-**[Swanvik Policy Desk](https://github.com/vivektmore/policydesk-rag)** answers tenants' questions from a property manager's policies. Every answer cites its source, and it says so when the documents don't have the answer. Its accuracy is measured on a fixed set of 40 questions, with the results in the README.
+### [Swanvik WhatsApp Receptionist (`whatsapp-receptionist`)](https://github.com/vivektmore/whatsapp-receptionist)
+WhatsApp Cloud API booking and lead-capture agent with `wamid` idempotency, 24-hour messaging window enforcement, human-handoff silencing, and a two-pane Simulator & Front-Desk Admin Inbox UI.
 
-▶ [Watch it answer and refuse (2.5 min)](https://youtu.be/glAZVies8Yc) · Python, FastAPI, pgvector, Azure OpenAI
+### [Swanvik Document Flow Agent (`m365-docflow-agent`)](https://github.com/vivektmore/m365-docflow-agent)
+Microsoft Copilot Studio, Power Automate, and Azure AI Foundry document-filing agent with scrubbed OpenAPI custom connectors, Adaptive Cards for missing SharePoint columns, and deterministic high-value approval gates.
 
-## How I work
+### [Swanvik Ledger Extract (`erp-doc-extract`)](https://github.com/vivektmore/erp-doc-extract)
+OCR + LLM document extraction pipeline for invoices, purchase orders, and claims with deterministic `Decimal` accounting validation, PO matching, duplicate blocking, a Human Review Queue UI, and QuickBooks Online / ERP posting.
 
-- **Failures are planned for.** Each README lists what can break and how it's handled.
-- **Results are measured.** Tests run on every change, and each README publishes its numbers with the date.
-- **You can run it yourself.** The setup steps are in each README, and the Azure infrastructure is included as code.
+### [Swanvik Ops Team (`slack-agent-team`)](https://github.com/vivektmore/slack-agent-team)
+Multi-agent Slack operations team with a lead router, specialist Claude agents with versioned skills, deterministic Slack Block Kit human approvals for all external writes, shared KB, and per-agent cost & trace tracking.
 
 ## Hire me
 
-- LinkedIn: [linkedin.com/in/vivektmore](https://www.linkedin.com/in/vivektmore/)
+Looking for an engineer to build or harden AI agents, MCP servers, RAG pipelines, or backend integrations?
+
+- LinkedIn: https://www.linkedin.com/in/vivektmore/
 - Email: vivektmore@gmail.com
 
-<sub>The Swanvik businesses in these projects are fictional, and all data is synthetic.</sub>
+*The Swanvik businesses in these projects are fictional, and all data is synthetic.*
