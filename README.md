@@ -107,7 +107,7 @@ Java 21 and Spring AI. Sorts and prioritizes support tickets, drafts a reply for
 ```mermaid
 flowchart LR
   IN["Call, message,<br/>email or ticket"] --> LLM["Model proposes<br/>a structured action"]
-  LLM --> GATE{{"Plain-code checks<br/>schema · math<br/>limits · confirmation"}}
+  LLM --> GATE{{"Code checks<br/>schema · math<br/>limits · confirm"}}
   GATE -->|passes| RUN["Run it<br/>and log it"]
   GATE -->|needs a person| HOLD["Hold for<br/>human approval"]
   GATE -->|fails| REV["Refuse or send<br/>to review"]
