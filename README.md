@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="LLMs reason. Plain code enforces the guardrails. Vivek More, AI agent developer: voice agents, MCP servers, RAG, enterprise AI integrations." width="100%">
+<img src="https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/banner.png" alt="LLMs reason. Plain code enforces the guardrails. Vivek More, AI agent developer: voice agents, MCP servers, RAG, enterprise AI integrations." width="100%">
 
 # Vivek More
 
