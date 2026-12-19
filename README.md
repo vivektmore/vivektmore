@@ -94,6 +94,21 @@ Java 21 and Spring AI. Sorts and prioritizes support tickets, drafts a reply for
 
 ## How I build
 
+<details>
+<summary><b>See how a request moves through the guardrails</b></summary>
+
+```mermaid
+flowchart LR
+  IN["Call, message,<br/>email or ticket"] --> LLM["Model proposes<br/>a structured action"]
+  LLM --> GATE{"Plain-code checks<br/>schema · math · limits · confirmation"}
+  GATE -->|passes| RUN["Run it<br/>and log it"]
+  GATE -->|needs a person| HOLD["Hold for<br/>human approval"]
+  GATE -->|fails| REV["Refuse or send<br/>to review"]
+  HOLD -->|approved| RUN
+```
+
+</details>
+
 - **Approvals and math live outside the model.** Refunds, bookings, filings and payments pass through code checks and human approval that a prompt cannot talk its way past.
 - **Tested against attacks, not just happy paths.** Every agent has prompt-injection and quality evaluations in CI.
 - **Safe by default in production.** Logs are redacted, database roles have least privilege, and apps refuse to start with default keys.
