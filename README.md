@@ -1,12 +1,8 @@
 <img src="https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/banner.png" alt="LLMs reason. Plain code enforces the guardrails. Vivek More, AI agent developer: voice agents, MCP servers, RAG, enterprise AI integrations." width="100%">
 
-# Vivek More
-
-**LLMs reason. Plain code enforces the guardrails.**
-
 I build AI agents that businesses can trust with real customers, real money and real documents: the model handles language, and deterministic code decides what is allowed to happen.
 
-`16 years shipping production backends` · `Ex-Microsoft, Dynamics 365 Contact Center voice` · `Built a 40,000-concurrent-call simulator`
+**16 years shipping production backends** · **Ex-Microsoft, Dynamics 365 Contact Center voice** · **Built a 40,000-concurrent-call simulator**
 
 ---
 
@@ -19,8 +15,8 @@ Every project here runs part of **Swanvik Group**, one fictional company with a 
 - **9:15 AM** · *"No internet since 7am, red light on router. Elderly mother uses a medical alert device."* The ticket is marked P1 and sent to network operations, with a draft reply waiting for an agent to approve. → [Ticket Triage](https://github.com/vivektmore/tickettriage-springai)
 - **10:30 AM** · Order SHK-1042 arrived with a cracked kettle. Claude prepares the refund preview, and the refund is applied only after the support agent confirms. → [Store Ops MCP](https://github.com/vivektmore/storeops-mcp)
 - **11:40 AM** · A supplier invoice bills more than what is left on its purchase order. It doesn't post. It waits for a reviewer, next to the original scan. → [Ledger Extract](https://github.com/vivektmore/ledgerextract-azure-docai)
-- **1:20 PM** · A tenant asks about the pet deposit for two cats and gets *"$600 refundable, $70 a month"*, citing the exact Pet Policy text. Then they ask for the rooftop Wi-Fi password, which no policy contains, and get an honest answer that the policies don't say. → [Policy Desk](https://github.com/vivektmore/policydesk-rag)
-- **3:05 PM** · An $18,200 security invoice arrives in Outlook. It is sorted into Finance/Invoices, and because it is over $10,000 it waits for approval before filing. → [Document Flow](https://github.com/vivektmore/docflow-copilot-powerautomate)
+- **1:20 PM** · A tenant asks about the pet deposit for two cats and gets *"$600 refundable, $70 a month"*, citing the exact Pet Policy text. → [Policy Desk](https://github.com/vivektmore/policydesk-rag)
+- **3:05 PM** · A $2,100 freight invoice arrives in Outlook without a cost center. Before filing it in Finance/Invoices, the agent asks for the missing field with an Adaptive Card in Teams. → [Document Flow](https://github.com/vivektmore/docflow-copilot-powerautomate)
 - **4:30 PM** · In Slack, the agent team drafts the weekly digest and posts an Approve button. Nothing goes out until a person presses it. → [Ops Team](https://github.com/vivektmore/opsteam-slack-agents)
 
 ## Things my agents refused to do
@@ -47,7 +43,9 @@ Real attacks from the test and evaluation suites, one per system.
 ### [Swanvik Voice Receptionist](https://github.com/vivektmore/voice-receptionist)
 An AI phone receptionist for a dental clinic. It answers questions, books, moves and cancels appointments by voice, and hands urgent calls to staff with a summary.
 
-[![Watch the walkthrough](https://img.youtube.com/vi/uwOzZGRUCAo/hqdefault.jpg)](https://youtu.be/uwOzZGRUCAo)
+[![Watch the walkthrough](https://img.youtube.com/vi/uwOzZGRUCAo/maxresdefault.jpg)](https://youtu.be/uwOzZGRUCAo)
+
+▶ [Watch the walkthrough](https://youtu.be/uwOzZGRUCAo)
 
 </td>
 <td width="50%" valign="top">
@@ -55,7 +53,9 @@ An AI phone receptionist for a dental clinic. It answers questions, books, moves
 ### [Swanvik Store Ops MCP](https://github.com/vivektmore/storeops-mcp)
 An MCP server that lets Claude work on a shop's orders safely: scoped keys, a two-step confirm for refunds and cancellations, and an audit log nobody can edit.
 
-[![Watch the walkthrough](https://img.youtube.com/vi/snALk-nr5Ag/hqdefault.jpg)](https://youtu.be/snALk-nr5Ag)
+[![Watch the walkthrough](https://img.youtube.com/vi/snALk-nr5Ag/maxresdefault.jpg)](https://youtu.be/snALk-nr5Ag)
+
+▶ [Watch the walkthrough](https://youtu.be/snALk-nr5Ag)
 
 </td>
 </tr>
@@ -65,7 +65,9 @@ An MCP server that lets Claude work on a shop's orders safely: scoped keys, a tw
 ### [Swanvik Policy Desk](https://github.com/vivektmore/policydesk-rag)
 Answers staff questions only from company policy, cites the exact source, and says so when the answer isn't there. Quality is measured, not guessed.
 
-[![Watch the walkthrough](https://img.youtube.com/vi/glAZVies8Yc/hqdefault.jpg)](https://youtu.be/glAZVies8Yc)
+[![Watch the walkthrough](https://img.youtube.com/vi/glAZVies8Yc/maxresdefault.jpg)](https://youtu.be/glAZVies8Yc)
+
+▶ [Watch the walkthrough](https://youtu.be/glAZVies8Yc)
 
 </td>
 <td width="50%" valign="top">
@@ -73,7 +75,7 @@ Answers staff questions only from company policy, cites the exact source, and sa
 ### [Swanvik Ticket Triage](https://github.com/vivektmore/tickettriage-springai)
 Java 21 and Spring AI. Sorts and prioritizes support tickets, drafts a reply for an agent to approve, and falls back to rules when the model is unsure.
 
-![Ticket triage demo](https://raw.githubusercontent.com/vivektmore/tickettriage-springai/main/docs/media/triage-and-approve.gif)
+[![Ticket triage demo: an outage ticket is marked P1 and an agent approves the draft reply](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/triage.gif)](https://github.com/vivektmore/tickettriage-springai)
 
 </td>
 </tr>
@@ -103,4 +105,4 @@ I'm usually brought in for one of three things:
 2. **Safe MCP servers and enterprise integrations:** connecting AI to your data and tools without handing it the keys.
 3. **Hardening AI prototypes for production:** guardrails, evaluations, security and deployment.
 
-[LinkedIn](https://www.linkedin.com/in/vivektmore/) · vivektmore@gmail.com
+[LinkedIn](https://www.linkedin.com/in/vivektmore/) · [vivektmore@gmail.com](mailto:vivektmore@gmail.com)
