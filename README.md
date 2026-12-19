@@ -77,6 +77,8 @@ Java 21 and Spring AI. Sorts and prioritizes support tickets, drafts a reply for
 
 [![Ticket triage demo: an outage ticket is marked P1 and an agent approves the draft reply](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/triage.gif)](https://github.com/vivektmore/tickettriage-springai)
 
+→ [View the repo](https://github.com/vivektmore/tickettriage-springai)
+
 </td>
 </tr>
 </table>
