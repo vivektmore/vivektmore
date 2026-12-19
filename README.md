@@ -2,7 +2,7 @@
 
 I build AI agents that businesses can trust with real customers, real money and real documents: the model handles language, and deterministic code decides what is allowed to happen.
 
-**16 years shipping production backends** · **Ex-Microsoft, Dynamics 365 Contact Center voice** · **Built a 40,000-concurrent-call simulator**
+**16 years building enterprise products** · **Ex-Microsoft, Dynamics 365 Contact Center voice** · **Built a 40,000-concurrent-call simulator**
 
 ---
 
