@@ -5,9 +5,9 @@ I build AI agents that businesses can trust with real customers, real money and 
 **16 years building enterprise products** · **Ex-Microsoft, Nuance and Citi** · **Shipped voice AI for Dynamics 365 Contact Center**
 
 **Highlights**
-- A voice simulator on Azure that scales to 40,000 concurrent calls, saves about $100K a year, and can be driven by AI agents through an MCP server.
-- An AI incident investigation agent that cut on-call triage time by about 60%.
-- Backend services and the GDPR service for Yahoo's subscription platform, used by about 300M people.
+- **A 40,000-concurrent-call voice simulator on Azure** that saves ~$100K/year, and AI agents can drive it through an MCP server.
+- **An AI incident investigation agent** that cut on-call triage time by ~60%.
+- **Backend and GDPR services for Yahoo's subscription platform**, serving ~300M users.
 
 ---
 
@@ -107,7 +107,7 @@ Java 21 and Spring AI. Sorts and prioritizes support tickets, drafts a reply for
 ```mermaid
 flowchart LR
   IN["Call, message,<br/>email or ticket"] --> LLM["Model proposes<br/>a structured action"]
-  LLM --> GATE{"Plain-code checks<br/>schema · math · limits · confirmation"}
+  LLM --> GATE{{"Plain-code checks<br/>schema · math<br/>limits · confirmation"}}
   GATE -->|passes| RUN["Run it<br/>and log it"]
   GATE -->|needs a person| HOLD["Hold for<br/>human approval"]
   GATE -->|fails| REV["Refuse or send<br/>to review"]
