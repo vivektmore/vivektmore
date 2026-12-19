@@ -2,7 +2,12 @@
 
 I build AI agents that businesses can trust with real customers, real money and real documents: the model handles language, and deterministic code decides what is allowed to happen.
 
-**16 years building enterprise products** · **Ex-Microsoft, Dynamics 365 Contact Center voice** · **Built a 40,000-concurrent-call simulator**
+**16 years building enterprise products** · **Ex-Microsoft, Nuance and Citi** · **Shipped voice AI for Dynamics 365 Contact Center**
+
+**Highlights**
+- A voice simulator on Azure that scales to 40,000 concurrent calls, saves about $100K a year, and can be driven by AI agents through an MCP server.
+- An AI incident investigation agent that cut on-call triage time by about 60%.
+- Backend services and the GDPR service for Yahoo's subscription platform, used by about 300M people.
 
 ---
 
