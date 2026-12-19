@@ -16,19 +16,19 @@ Model Context Protocol (MCP) server connecting Claude and AI assistants to an e-
 AI phone receptionist for a dental clinic that answers clinic questions, checks real-time slots, books/moves/cancels appointments by voice, and hands urgent calls off to front-desk staff with a structured summary.
 [Watch walkthrough](https://youtu.be/uwOzZGRUCAo)
 
-### [Swanvik Ticket Triage (`ticket-triage`)](https://github.com/vivektmore/ticket-triage)
+### [Swanvik Ticket Triage (`tickettriage-springai`)](https://github.com/vivektmore/tickettriage-springai)
 Java 21 / Spring Boot 4 / Spring AI support ticket triage service with deterministic P1 safety guardrails, keyword-rules fallback, PostgreSQL audit logging, an Agent Queue Console UI, and Azure Container Apps Terraform deployment.
 
 ### [Swanvik WhatsApp Receptionist (`whatsapp-receptionist`)](https://github.com/vivektmore/whatsapp-receptionist)
 WhatsApp Cloud API booking and lead-capture agent with `wamid` idempotency, 24-hour messaging window enforcement, human-handoff silencing, and a two-pane Simulator & Front-Desk Admin Inbox UI.
 
-### [Swanvik Document Flow Agent (`m365-docflow-agent`)](https://github.com/vivektmore/m365-docflow-agent)
+### [Swanvik Document Flow Agent (`docflow-copilot-powerautomate`)](https://github.com/vivektmore/docflow-copilot-powerautomate)
 Microsoft Copilot Studio, Power Automate, and Azure AI Foundry document-filing agent with scrubbed OpenAPI custom connectors, Adaptive Cards for missing SharePoint columns, and deterministic high-value approval gates.
 
-### [Swanvik Ledger Extract (`erp-doc-extract`)](https://github.com/vivektmore/erp-doc-extract)
+### [Swanvik Ledger Extract (`ledgerextract-azure-docai`)](https://github.com/vivektmore/ledgerextract-azure-docai)
 OCR + LLM document extraction pipeline for invoices, purchase orders, and claims with deterministic `Decimal` accounting validation, PO matching, duplicate blocking, a Human Review Queue UI, and QuickBooks Online / ERP posting.
 
-### [Swanvik Ops Team (`slack-agent-team`)](https://github.com/vivektmore/slack-agent-team)
+### [Swanvik Ops Team (`opsteam-slack-agents`)](https://github.com/vivektmore/opsteam-slack-agents)
 Multi-agent Slack operations team with a lead router, specialist Claude agents with versioned skills, deterministic Slack Block Kit human approvals for all external writes, shared KB, and per-agent cost & trace tracking.
 
 ## Hire me
