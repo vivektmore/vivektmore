@@ -5,12 +5,12 @@ I build AI agents that businesses can trust with real customers, real money and 
 **16 years building enterprise products** · **Ex-Microsoft, Nuance and Citi** · **Shipped voice AI for Dynamics 365 Contact Center**
 
 **Highlights**
-- **An evaluation platform for contact center AI agents at Microsoft.** I led its design and development: it simulates customer conversations by text and voice, then scores response quality, task completion, speech and tool use.
-- **A 40,000-concurrent-call voice simulator on Azure** that saves ~$100K/year, and AI agents can drive it through an MCP server.
-- **An AI incident investigation agent** that cut on-call triage time by ~60%.
-- **Backend and GDPR services for Yahoo's subscription platform**, serving ~300M users.
-- **Nine AI systems published here**, each with its code, tests and a video walkthrough.
-- **Measured, not just claimed:** on synthetic test sets, [0 of 18 problem invoices](https://github.com/vivektmore/invoiceintake-n8n-automation#numbers) were posted by mistake, and AI triage got [19 of 20 hard support tickets](https://github.com/vivektmore/tickettriage-springai#evaluation--quality-numbers) right where keyword rules got 1.
+- **Contact center AI evaluation platform** at Microsoft: simulates customers, scores AI agents
+- **40,000-concurrent-call voice simulator** on Azure, saving ~$100K/year
+- **AI incident investigation agent** that cut on-call triage time by ~60%
+- **Backend and GDPR services** for Yahoo's subscription platform, ~300M users
+- **Nine AI systems published here**, each with code, tests and a video walkthrough
+- **Synthetic test results:** [0 of 18 bad invoices](https://github.com/vivektmore/invoiceintake-n8n-automation#numbers) posted, [19 of 20 hard tickets](https://github.com/vivektmore/tickettriage-springai#evaluation--quality-numbers) sorted correctly
 
 ---
 
