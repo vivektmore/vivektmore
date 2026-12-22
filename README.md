@@ -125,6 +125,17 @@ flowchart LR
 - **Safe by default in production.** Logs are redacted, database roles have least privilege, and apps refuse to start with default keys.
 - **Shipped like real software.** Dependency and image scans, pinned CI actions, and Terraform deploys to Azure that only run on a commit that passed.
 
+**What to check before production, and where to see it**
+
+| Quality | Best example |
+|---|---|
+| **Security** | [Refunds and cancellations take a second, confirming call, enforced in code](https://github.com/vivektmore/storeops-mcp/blob/main/src/storeops/confirm.py) |
+| **Resilience** | [Seventeen ways a phone call can go wrong, and what happens in each](https://github.com/vivektmore/voice-receptionist#what-breaks-and-how-its-handled) |
+| **Observability** | [Tokens, cost and latency of every agent step](https://github.com/vivektmore/opsteam-slack-agents/blob/main/src/ops_team/models.py) |
+| **Scalability** | A 40,000-concurrent-call voice simulator at Microsoft. The systems here run small on purpose, and [say what growing would take](https://github.com/vivektmore/voice-receptionist#production-readiness) |
+| **Maintainability** | [Eighty labelled tickets and strict build checks on every pull request](https://github.com/vivektmore/tickettriage-springai#evaluation--quality-numbers) |
+| **Operational ownership** | [A guide to health checks, faults, rollback and key changes](https://github.com/vivektmore/voice-receptionist/blob/main/docs/operations.md) |
+
 ## Work with me
 
 I'm usually brought in for one of three things:
