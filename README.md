@@ -136,7 +136,7 @@ flowchart LR
 | **Observability** | [Tokens, cost and latency of every agent step](https://github.com/vivektmore/opsteam-slack-agents/blob/main/src/ops_team/models.py) |
 | **Scalability** | A 40,000-concurrent-call voice simulator at Microsoft. The systems here run small on purpose, and [say what growing would take](https://github.com/vivektmore/voice-receptionist#production-readiness) |
 | **Maintainability** | [Eighty labelled tickets and strict build checks on every pull request](https://github.com/vivektmore/tickettriage-springai#evaluation--quality-numbers) |
-| **Operational ownership** | [A kill switch for the agent](https://github.com/vivektmore/storeops-mcp/blob/main/docs/operations.md#pause-automation-kill-switch), and [a guide to health checks, faults, rollback and key changes](https://github.com/vivektmore/voice-receptionist/blob/main/docs/operations.md) |
+| **Operational ownership** | [A kill switch for the agent](https://github.com/vivektmore/storeops-mcp/blob/main/docs/operations.md#pause-automation-kill-switch), [a guide to health checks, faults, rollback and key changes](https://github.com/vivektmore/voice-receptionist/blob/main/docs/operations.md), and [a failure alert by email, tested on the live service](https://github.com/vivektmore/storeops-mcp#numbers) |
 
 ## Work with me
 
