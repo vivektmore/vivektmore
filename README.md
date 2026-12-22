@@ -82,9 +82,9 @@ Answers staff questions only from company policy, cites the exact source, and sa
 ### [Swanvik Ticket Triage](https://github.com/vivektmore/tickettriage-springai)
 Java 21 and Spring AI. Sorts and prioritizes support tickets, drafts a reply for an agent to approve, and falls back to rules when the model is unsure.
 
-[![Ticket triage demo: an outage ticket is marked P1 and an agent approves the draft reply](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/triage.gif)](https://github.com/vivektmore/tickettriage-springai)
+[![Ticket triage demo: an outage ticket is marked P1 and an agent approves the draft reply](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/triage.gif)](https://youtu.be/CVu9hsyu8Hk)
 
-→ [View the repo](https://github.com/vivektmore/tickettriage-springai)
+▶ [Watch the walkthrough](https://youtu.be/CVu9hsyu8Hk)
 
 </td>
 </tr>
@@ -92,12 +92,13 @@ Java 21 and Spring AI. Sorts and prioritizes support tickets, drafts a reply for
 
 ## More systems
 
-| System | What it does | Guardrail | Stack |
-|---|---|---|---|
-| [Swanvik WhatsApp Receptionist](https://github.com/vivektmore/whatsapp-receptionist) | Books appointments and captures leads on WhatsApp | Confirms before every booking; hands off to staff | WhatsApp Cloud API, Python |
-| [Swanvik Ledger Extract](https://github.com/vivektmore/ledgerextract-azure-docai) | Reads invoices, checks them against purchase orders, posts to the ledger | Every number is checked in code before posting | Azure Document Intelligence, QuickBooks |
-| [Swanvik Document Flow](https://github.com/vivektmore/docflow-copilot-powerautomate) | Files Outlook and Teams documents into SharePoint | Approval required at $10k and above | Copilot Studio, Power Automate, Azure AI Foundry |
-| [Swanvik Ops Team](https://github.com/vivektmore/opsteam-slack-agents) | A team of Claude agents handling sales, support and reporting in Slack | A person approves every external send | Claude agents, Slack Block Kit |
+| System | What it does | Guardrail | Stack | Video |
+|---|---|---|---|---|
+| [Swanvik WhatsApp Receptionist](https://github.com/vivektmore/whatsapp-receptionist) | Books appointments and captures leads on WhatsApp | Confirms before every booking; hands off to staff | WhatsApp Cloud API, Python | [▶ Watch](https://youtu.be/Cygkn1_Q3UE) |
+| [Swanvik Ledger Extract](https://github.com/vivektmore/ledgerextract-azure-docai) | Reads invoices, checks them against purchase orders, posts to the ledger | Every number is checked in code before posting | Azure Document Intelligence, QuickBooks | [▶ Watch](https://youtu.be/bUeW-oxJpYQ) |
+| [Swanvik Document Flow](https://github.com/vivektmore/docflow-copilot-powerautomate) | Files Outlook and Teams documents into SharePoint | Approval required at $10k and above | Copilot Studio, Power Automate, Azure AI Foundry | [▶ Watch](https://youtu.be/NynZ4lCSbzs) |
+| [Swanvik Ops Team](https://github.com/vivektmore/opsteam-slack-agents) | A team of Claude agents handling sales, support and reporting in Slack | A person approves every external send | Claude agents, Slack Block Kit | [▶ Watch](https://youtu.be/DcJ3QmoQhxc) |
+| [Swanvik Invoice Intake](https://github.com/vivektmore/invoiceintake-n8n-automation) | Reads supplier invoices from an inbox and posts the clean ones to a ledger | Totals, purchase orders and duplicates are checked in code; a person decides the rest | n8n, PostgreSQL | [▶ Watch](https://youtu.be/chaerK1g7jk) |
 
 ## How I build
 
