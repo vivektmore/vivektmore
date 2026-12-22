@@ -123,7 +123,7 @@ flowchart LR
 </details>
 
 - **Approvals and math live outside the model.** Refunds, bookings, filings and payments pass through code checks and human approval that a prompt cannot talk its way past.
-- **Tested against attacks, not just happy paths.** Every agent has prompt-injection and quality evaluations in CI, and a build fails when a score drops.
+- **Tested against attacks, not just happy paths.** Every agent is tested in CI against prompt injection and other untrusted input, and where there's an evaluation suite, a build fails when a score drops.
 - **Safe by default in production.** Logs are redacted, database roles have least privilege, apps refuse to start with default keys, and one setting pauses an agent without a redeploy. Most systems rate-limit each client, and most READMEs list the personal data kept and how to set a retention period.
 - **Shipped like real software.** Dependency, image and CodeQL scans, a dependency list (SBOM) built on every change, pinned CI actions, and Terraform deploys to Azure that only run on a commit that passed.
 
