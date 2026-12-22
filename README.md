@@ -50,7 +50,7 @@ Real attacks from the test and evaluation suites, one per system.
 ### [Swanvik Voice Receptionist](https://github.com/vivektmore/voice-receptionist)
 An AI phone receptionist for a dental clinic. It answers questions, books, moves and cancels appointments by voice, and hands urgent calls to staff with a summary.
 
-[![Watch the walkthrough](https://img.youtube.com/vi/uwOzZGRUCAo/maxresdefault.jpg)](https://youtu.be/uwOzZGRUCAo)
+[![A live call, sped up: the receptionist books a checkup, then the front desk gets the caller with a written summary](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/voice.gif)](https://youtu.be/uwOzZGRUCAo)
 
 ▶ [Watch the walkthrough](https://youtu.be/uwOzZGRUCAo)
 
@@ -60,7 +60,7 @@ An AI phone receptionist for a dental clinic. It answers questions, books, moves
 ### [Swanvik Store Ops MCP](https://github.com/vivektmore/storeops-mcp)
 An MCP server that lets Claude work on a shop's orders safely: scoped keys, a two-step confirm for refunds and cancellations, and an audit log nobody can edit.
 
-[![Watch the walkthrough](https://img.youtube.com/vi/snALk-nr5Ag/maxresdefault.jpg)](https://youtu.be/snALk-nr5Ag)
+[![Claude prepares a $39.99 refund and waits; after the agent approves, the confirmation token is used and the return is recorded](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/storeops.gif)](https://youtu.be/snALk-nr5Ag)
 
 ▶ [Watch the walkthrough](https://youtu.be/snALk-nr5Ag)
 
@@ -72,7 +72,7 @@ An MCP server that lets Claude work on a shop's orders safely: scoped keys, a tw
 ### [Swanvik Policy Desk](https://github.com/vivektmore/policydesk-rag)
 Answers staff questions only from company policy, cites the exact source, and says so when the answer isn't there. Quality is measured, not guessed.
 
-[![Watch the walkthrough](https://img.youtube.com/vi/glAZVies8Yc/maxresdefault.jpg)](https://youtu.be/glAZVies8Yc)
+[![A pet deposit question is answered with a citation; a question the policies do not cover is refused](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/policydesk.gif)](https://youtu.be/glAZVies8Yc)
 
 ▶ [Watch the walkthrough](https://youtu.be/glAZVies8Yc)
 
