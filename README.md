@@ -135,4 +135,4 @@ I'm usually brought in for one of three things:
 
 **Need an agent that says no to the right things?**
 
-[LinkedIn](https://www.linkedin.com/in/vivektmore/) · [vivektmore@gmail.com](mailto:vivektmore@gmail.com)
+[Hire me on Upwork](https://www.upwork.com/freelancers/~01415381fb8bfbf8bb) · [LinkedIn](https://www.linkedin.com/in/vivektmore/) · [vivektmore@gmail.com](mailto:vivektmore@gmail.com)
