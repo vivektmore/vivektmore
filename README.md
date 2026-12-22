@@ -82,7 +82,7 @@ Answers staff questions only from company policy, cites the exact source, and sa
 ### [Swanvik Ticket Triage](https://github.com/vivektmore/tickettriage-springai)
 Java 21 and Spring AI. Sorts and prioritizes support tickets, drafts a reply for an agent to approve, and falls back to rules when the model is unsure.
 
-[![Ticket triage demo: an outage ticket is marked P1 and an agent approves the draft reply](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/triage.gif)](https://youtu.be/CVu9hsyu8Hk)
+[![An outage ticket is marked P1 and sent to network operations; an agent edits the draft reply and approves it](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/triage.gif)](https://youtu.be/CVu9hsyu8Hk)
 
 ▶ [Watch the walkthrough](https://youtu.be/CVu9hsyu8Hk)
 
