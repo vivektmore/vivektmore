@@ -122,8 +122,8 @@ flowchart LR
 
 - **Approvals and math live outside the model.** Refunds, bookings, filings and payments pass through code checks and human approval that a prompt cannot talk its way past.
 - **Tested against attacks, not just happy paths.** Every agent has prompt-injection and quality evaluations in CI.
-- **Safe by default in production.** Logs are redacted, database roles have least privilege, and apps refuse to start with default keys.
-- **Shipped like real software.** Dependency and image scans, pinned CI actions, and Terraform deploys to Azure that only run on a commit that passed.
+- **Safe by default in production.** Logs are redacted, database roles have least privilege, apps refuse to start with default keys, and one setting pauses an agent without a redeploy.
+- **Shipped like real software.** Dependency, image and CodeQL scans, a dependency list (SBOM) built on every change, pinned CI actions, and Terraform deploys to Azure that only run on a commit that passed.
 
 **What to check before production, and where to see it**
 
@@ -134,7 +134,7 @@ flowchart LR
 | **Observability** | [Tokens, cost and latency of every agent step](https://github.com/vivektmore/opsteam-slack-agents/blob/main/src/ops_team/models.py) |
 | **Scalability** | A 40,000-concurrent-call voice simulator at Microsoft. The systems here run small on purpose, and [say what growing would take](https://github.com/vivektmore/voice-receptionist#production-readiness) |
 | **Maintainability** | [Eighty labelled tickets and strict build checks on every pull request](https://github.com/vivektmore/tickettriage-springai#evaluation--quality-numbers) |
-| **Operational ownership** | [A guide to health checks, faults, rollback and key changes](https://github.com/vivektmore/voice-receptionist/blob/main/docs/operations.md) |
+| **Operational ownership** | [A kill switch for the agent](https://github.com/vivektmore/storeops-mcp/blob/main/docs/operations.md#pause-automation-kill-switch), and [a guide to health checks, faults, rollback and key changes](https://github.com/vivektmore/voice-receptionist/blob/main/docs/operations.md) |
 
 ## Work with me
 
