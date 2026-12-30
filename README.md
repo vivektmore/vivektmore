@@ -12,7 +12,7 @@ I build AI agents that businesses can trust with real customers, real money and 
 - **Nine AI systems published here**, each with code, tests and a video walkthrough
 - **Synthetic test results:** [0 of 18 bad invoices](https://github.com/vivektmore/invoiceintake-n8n-automation#numbers) posted, [19 of 20 hard tickets](https://github.com/vivektmore/tickettriage-springai#evaluation--quality-numbers) sorted correctly
 
-**Jump to:** [Systems](#featured-systems) · [How I build](#how-i-build) · [Web apps and SaaS](#from-idea-to-launch-web-apps-and-saas-products) · [Hire me](#work-with-me)
+**Jump to:** [Systems](#user-content-featured-systems) · [How I build](#user-content-how-i-build) · [Web apps and SaaS](#user-content-from-idea-to-launch-web-apps-and-saas-products) · [Hire me](#user-content-work-with-me)
 
 ---
 
@@ -227,11 +227,12 @@ Need the whole product, not only the agent? I can design and build it with you, 
 
 ## Work with me
 
-I'm usually brought in for one of three things:
+I'm usually brought in for one of four things:
 
 1. **New voice and AI agents, from zero to live:** phone, WhatsApp, Teams or Slack.
 2. **Safe MCP servers and enterprise integrations:** connecting AI to your data and tools without handing it the keys.
 3. **Hardening AI prototypes for production:** guardrails, evaluations, security and deployment.
+4. **Web apps and SaaS products, from idea to launch:** design, front end, backend and deployment.
 
 **Need an agent that says no to the right things?**
 
