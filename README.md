@@ -140,43 +140,90 @@ flowchart LR
 
 ## From idea to launch: web apps and SaaS products
 
-Need the whole product, not only the agent? I can design and build it with you, from the first screens to launch. **The videos below show clickable concepts with sample data and no backend, not finished products.**
+Need the whole product, not only the agent? I can design and build it with you, from the first screens to launch. Each video walks through an interactive concept with sample data. Pick a picture to watch it.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [AI agent control panel](https://youtu.be/m2GCWfufvdM)
-Supervise a team of AI agents: approve or refuse what they ask, replay a decision step by step, and set how far they may go.
+<kbd>[![Concept with sample data: a menu flips through five bowls, each with its own bright color](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-restaurant.gif)](https://youtu.be/_n8fDyDj9YY)</kbd>
 
-<kbd>[![Concept with sample data: three agents wait for approval, then a person drags cords to set how much agents may do alone](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-agents.gif)](https://youtu.be/m2GCWfufvdM)</kbd>
-
-▶ [Watch the concept](https://youtu.be/m2GCWfufvdM)
+**[Restaurant ordering](https://youtu.be/_n8fDyDj9YY)**<br>Every bowl gets its own color, big and bold.
 
 </td>
 <td width="50%" valign="top">
 
-### [Delivery tracking](https://youtu.be/jf4Qw9CqLkI)
-One map for dispatcher, driver and customer. Send a van around a closed street, and the driver and customer see the new times.
+<kbd>[![Concept with sample data: the sun is dragged along its path and the sky turns to sunset](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-clinic.gif)](https://youtu.be/Lu6eIgAGxy0)</kbd>
 
-<kbd>[![Concept with sample data: the dispatcher routes a van around a closed street, then the driver and customer phones follow a delivery](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-delivery.gif)](https://youtu.be/jf4Qw9CqLkI)</kbd>
+**[Clinic booking](https://youtu.be/Lu6eIgAGxy0)**<br>Drag the sun across the sky to pick a free time.
 
-▶ [Watch the concept](https://youtu.be/jf4Qw9CqLkI)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<kbd>[![Concept with sample data: a house goes from daylight to dusk and its windows light up](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-property.gif)](https://youtu.be/Hun6j1msXw0)</kbd>
+
+**[Property search](https://youtu.be/Hun6j1msXw0)**<br>See the same home from midday to dusk.
+
+</td>
+<td width="50%" valign="top">
+
+<kbd>[![Concept with sample data: a slider compares a garden before and after the work](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-field-service.gif)](https://youtu.be/ehpQYTDwcrk)</kbd>
+
+**[Field service](https://youtu.be/ehpQYTDwcrk)**<br>Show the customer before and after, then take the payment.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<kbd>[![Concept with sample data: turning circles draw a wave until it matches the target](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-learning.gif)](https://youtu.be/JLzKulrWQlg)</kbd>
+
+**[Online learning](https://youtu.be/JLzKulrWQlg)**<br>Drag the circles until the waves match.
+
+</td>
+<td width="50%" valign="top">
+
+<kbd>[![Concept with sample data: cords are pulled longer and more tasks move to done alone](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-agents.gif)](https://youtu.be/m2GCWfufvdM)</kbd>
+
+**[AI agent control panel](https://youtu.be/m2GCWfufvdM)**<br>Pull a cord to set how much AI agents may do alone.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<kbd>[![Concept with sample data: a new route is drawn around a closed street](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-delivery.gif)](https://youtu.be/jf4Qw9CqLkI)</kbd>
+
+**[Delivery tracking](https://youtu.be/jf4Qw9CqLkI)**<br>Send a van around a closed street, and everyone sees the new times.
+
+</td>
+<td width="50%" valign="top">
+
+<kbd>[![Concept with sample data: two sliders move and the revenue forecast grows](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-analytics.gif)](https://youtu.be/sDuKspY97c4)</kbd>
+
+**[Subscription analytics](https://youtu.be/sDuKspY97c4)**<br>Move two sliders, and next year's revenue follows.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<kbd>[![Concept with sample data: a deal is dragged to won and the forecast goes up](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-crm.gif)](https://youtu.be/5WR-wd25YOs)</kbd>
+
+**[Sales CRM](https://youtu.be/5WR-wd25YOs)**<br>Drag a deal forward, and the forecast follows.
+
+</td>
+<td width="50%" valign="top">
+
+<kbd>[![Concept with sample data: names and faces are hidden with one press](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-hiring.gif)](https://youtu.be/MJIZQXD_2yo)</kbd>
+
+**[Hiring board](https://youtu.be/MJIZQXD_2yo)**<br>Must-haves marked in the text, names hidden for a fairer first look.
 
 </td>
 </tr>
 </table>
-
-**More concepts**
-
-- [Subscription analytics](https://youtu.be/sDuKspY97c4): where the revenue comes from, who is likely to leave, and a forecast you change with sliders
-- [Sales CRM](https://youtu.be/5WR-wd25YOs): a deal board that shows which deals are going cold, with follow-ups and call transcripts
-- [Field service](https://youtu.be/ehpQYTDwcrk): a day plan that moves jobs out of the rain, and quotes made by tapping a drawn garden
-- [Hiring board](https://youtu.be/MJIZQXD_2yo): must-haves marked in each application, and names hidden for a fairer first look
-- [Clinic booking](https://youtu.be/Lu6eIgAGxy0): a time picker where you drag the sun across the sky, and a front desk calendar with a waiting room
-- [Property search](https://youtu.be/Hun6j1msXw0): a list and map that move together, and a home seen from morning to night
-- [Restaurant ordering](https://youtu.be/_n8fDyDj9YY): a bowl builder with a running price, and a kitchen screen that shows how long orders have waited
-- [Online learning](https://youtu.be/JLzKulrWQlg): lessons people play with, and a teacher page that shows where learners stop
 
 ## Work with me
 
