@@ -227,7 +227,7 @@ Need the whole product, not only the agent? I can design and build it with you, 
 
 ## Work with me
 
-I'm usually brought in for one of four things:
+I can help with four things:
 
 1. **New voice and AI agents, from zero to live:** phone, WhatsApp, Teams or Slack.
 2. **Safe MCP servers and enterprise integrations:** connecting AI to your data and tools without handing it the keys.
