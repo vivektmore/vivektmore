@@ -12,13 +12,13 @@ I build AI agents that businesses can trust with real customers, real money and 
 - **Nine AI systems published here**, each with code, tests and a video walkthrough
 - **Synthetic test results:** [0 of 18 bad invoices](https://github.com/vivektmore/invoiceintake-n8n-automation#numbers) posted, [19 of 20 hard tickets](https://github.com/vivektmore/tickettriage-springai#evaluation--quality-numbers) sorted correctly
 
-**Jump to:** [Systems](#featured-systems) · [How I build](#how-i-build) · [Hire me](#work-with-me)
+**Jump to:** [Systems](#featured-systems) · [How I build](#how-i-build) · [Web apps and SaaS](#from-idea-to-launch-web-apps-and-saas-products) · [Hire me](#work-with-me)
 
 ---
 
 ## A day at Swanvik
 
-Every project here runs part of **Swanvik Group**, one fictional company with a dental clinic, a broadband provider, a home store, a builder and a property manager. All data is synthetic. Here is one ordinary day.
+Every system here runs part of **Swanvik Group**, one fictional company with a dental clinic, a broadband provider, a home store, a builder and a property manager. All data is synthetic. Here is one ordinary day.
 
 - **7:48 AM** · A patient asks on WhatsApp to move their appointment. Nothing changes until they confirm in their next message. → [WhatsApp Receptionist](https://github.com/vivektmore/whatsapp-receptionist)
 - **8:02 AM** · A new patient phones the dental clinic. The receptionist checks the caller's name and date of birth, books a checkup, and puts them through to the front desk with a written summary when they ask for a person. → [Voice Receptionist](https://github.com/vivektmore/voice-receptionist)
@@ -137,6 +137,46 @@ flowchart LR
 | **Scalability** | A 40,000-concurrent-call voice simulator at Microsoft. The systems here run small on purpose, and [say what growing would take](https://github.com/vivektmore/voice-receptionist#production-readiness) |
 | **Maintainability** | [Eighty labelled tickets and strict build checks on every pull request](https://github.com/vivektmore/tickettriage-springai#evaluation--quality-numbers) |
 | **Operational ownership** | [A kill switch for the agent](https://github.com/vivektmore/storeops-mcp/blob/main/docs/operations.md#pause-automation-kill-switch), [a guide to health checks, faults, rollback and key changes](https://github.com/vivektmore/voice-receptionist/blob/main/docs/operations.md), and [a failure alert by email, tested on the live service](https://github.com/vivektmore/storeops-mcp#numbers) |
+
+## From idea to launch: web apps and SaaS products
+
+Need the whole product, not only the agent? I can design and build it with you, from the first screens to launch. **The videos below show clickable concepts with sample data and no backend, not finished products.**
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [AI agent control panel](https://youtu.be/m2GCWfufvdM)
+Supervise a team of AI agents: approve or refuse what they ask, replay a decision step by step, and set how far they may go.
+
+<kbd>[![Concept with sample data: three agents wait for approval, then a person drags cords to set how much agents may do alone](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-agents.gif)](https://youtu.be/m2GCWfufvdM)</kbd>
+
+▶ [Watch the concept](https://youtu.be/m2GCWfufvdM)
+
+</td>
+<td width="50%" valign="top">
+
+### [Delivery tracking](https://youtu.be/jf4Qw9CqLkI)
+One map for dispatcher, driver and customer. Send a van around a closed street, and the driver and customer see the new times.
+
+<kbd>[![Concept with sample data: the dispatcher routes a van around a closed street, then the driver and customer phones follow a delivery](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-delivery.gif)](https://youtu.be/jf4Qw9CqLkI)</kbd>
+
+▶ [Watch the concept](https://youtu.be/jf4Qw9CqLkI)
+
+</td>
+</tr>
+</table>
+
+**More concepts**
+
+- [Subscription analytics](https://youtu.be/sDuKspY97c4): where the revenue comes from, who is likely to leave, and a forecast you change with sliders
+- [Sales CRM](https://youtu.be/5WR-wd25YOs): a deal board that shows which deals are going cold, with follow-ups and call transcripts
+- [Field service](https://youtu.be/ehpQYTDwcrk): a day plan that moves jobs out of the rain, and quotes made by tapping a drawn garden
+- [Hiring board](https://youtu.be/MJIZQXD_2yo): must-haves marked in each application, and names hidden for a fairer first look
+- [Clinic booking](https://youtu.be/Lu6eIgAGxy0): a time picker where you drag the sun across the sky, and a front desk calendar with a waiting room
+- [Property search](https://youtu.be/Hun6j1msXw0): a list and map that move together, and a home seen from morning to night
+- [Restaurant ordering](https://youtu.be/_n8fDyDj9YY): a bowl builder with a running price, and a kitchen screen that shows how long orders have waited
+- [Online learning](https://youtu.be/JLzKulrWQlg): lessons people play with, and a teacher page that shows where learners stop
 
 ## Work with me
 
