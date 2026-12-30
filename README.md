@@ -180,9 +180,25 @@ Need the whole product, not only the agent? I can design and build it with you, 
 </table>
 
 <details>
-<summary><b>See 6 more interactive concepts</b></summary>
+<summary><b>See 11 more interactive concepts</b></summary>
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+<kbd>[![Concept with sample data: a floating island turns from summer to autumn to winter as the dates move](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-travel.gif)](https://youtu.be/mCg3vHhcbvg)</kbd>
+
+**[Travel booking](https://youtu.be/mCg3vHhcbvg)**<br>Slide through the year, and the season and the price change.
+
+</td>
+<td width="50%" valign="top">
+
+<kbd>[![Concept with sample data: four jars fill with colored liquid as a project moves on](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-client-portal.gif)](https://youtu.be/guXydQKZpZE)</kbd>
+
+**[Client portal](https://youtu.be/guXydQKZpZE)**<br>Project progress as jars that fill up.
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -202,6 +218,22 @@ Need the whole product, not only the agent? I can design and build it with you, 
 <tr>
 <td width="50%" valign="top">
 
+<kbd>[![Concept with sample data: one word in a sentence changes and new helpers appear](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-marketplace.gif)](https://youtu.be/Tn5EwOCVNP4)</kbd>
+
+**[Service marketplace](https://youtu.be/Tn5EwOCVNP4)**<br>Change one word, and new people step forward.
+
+</td>
+<td width="50%" valign="top">
+
+<kbd>[![Concept with sample data: a warmth dial turns and the spoken greeting changes](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-call-assistant.gif)](https://youtu.be/XAhP65GoML8)</kbd>
+
+**[AI call assistant](https://youtu.be/XAhP65GoML8)**<br>Turn a dial to change how the assistant greets callers.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <kbd>[![Concept with sample data: a new route is drawn around a closed street](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-delivery.gif)](https://youtu.be/jf4Qw9CqLkI)</kbd>
 
 **[Delivery tracking](https://youtu.be/jf4Qw9CqLkI)**<br>Send a van around a closed street, and everyone sees the new times.
@@ -209,13 +241,20 @@ Need the whole product, not only the agent? I can design and build it with you, 
 </td>
 <td width="50%" valign="top">
 
+<kbd>[![Concept with sample data: a storefront scrolls from its front page to best sellers](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-store.gif)](https://youtu.be/yntBw0Z8Bjw)</kbd>
+
+**[Online store](https://youtu.be/yntBw0Z8Bjw)**<br>A storefront and its admin side, from cart to packed order.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <kbd>[![Concept with sample data: two sliders move and the revenue forecast grows](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-analytics.gif)](https://youtu.be/sDuKspY97c4)</kbd>
 
 **[Subscription analytics](https://youtu.be/sDuKspY97c4)**<br>Move two sliders, and next year's revenue follows.
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <kbd>[![Concept with sample data: a deal is dragged to won and the forecast goes up](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-crm.gif)](https://youtu.be/5WR-wd25YOs)</kbd>
@@ -223,6 +262,8 @@ Need the whole product, not only the agent? I can design and build it with you, 
 **[Sales CRM](https://youtu.be/5WR-wd25YOs)**<br>Drag a deal forward, and the forecast follows.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <kbd>[![Concept with sample data: names and faces are hidden with one press](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-hiring.gif)](https://youtu.be/MJIZQXD_2yo)</kbd>
