@@ -155,9 +155,9 @@ Need the whole product, not only the agent? I can design and build it with you, 
 </td>
 <td width="50%" valign="top">
 
-<kbd>[![Concept with sample data: the sun is dragged along its path and the sky turns to sunset](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-clinic.gif)](https://youtu.be/Lu6eIgAGxy0)</kbd>
+<kbd>[![Concept with sample data: a menu flips through five bowls, each with its own bright color](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-restaurant.gif)](https://youtu.be/_n8fDyDj9YY)</kbd>
 
-**[Clinic booking](https://youtu.be/Lu6eIgAGxy0)**<br>Drag the sun across the sky to pick a free time.
+**[Restaurant ordering](https://youtu.be/_n8fDyDj9YY)**<br>Every bowl gets its own color, big and bold.
 
 </td>
 </tr>
@@ -171,9 +171,9 @@ Need the whole product, not only the agent? I can design and build it with you, 
 </td>
 <td width="50%" valign="top">
 
-<kbd>[![Concept with sample data: two sliders move and the revenue forecast grows](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-analytics.gif)](https://youtu.be/sDuKspY97c4)</kbd>
+<kbd>[![Concept with sample data: the sun is dragged along its path and the sky turns to sunset](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-clinic.gif)](https://youtu.be/Lu6eIgAGxy0)</kbd>
 
-**[Subscription analytics](https://youtu.be/sDuKspY97c4)**<br>Move two sliders, and next year's revenue follows.
+**[Clinic booking](https://youtu.be/Lu6eIgAGxy0)**<br>Drag the sun across the sky to pick a free time.
 
 </td>
 </tr>
@@ -186,20 +186,11 @@ Need the whole product, not only the agent? I can design and build it with you, 
 <tr>
 <td width="50%" valign="top">
 
-<kbd>[![Concept with sample data: a menu flips through five bowls, each with its own bright color](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-restaurant.gif)](https://youtu.be/_n8fDyDj9YY)</kbd>
-
-**[Restaurant ordering](https://youtu.be/_n8fDyDj9YY)**<br>Every bowl gets its own color, big and bold.
-
-</td>
-<td width="50%" valign="top">
-
 <kbd>[![Concept with sample data: a house goes from daylight to dusk and its windows light up](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-property.gif)](https://youtu.be/Hun6j1msXw0)</kbd>
 
 **[Property search](https://youtu.be/Hun6j1msXw0)**<br>See the same home from midday to dusk.
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <kbd>[![Concept with sample data: turning circles draw a wave until it matches the target](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-learning.gif)](https://youtu.be/JLzKulrWQlg)</kbd>
@@ -207,11 +198,20 @@ Need the whole product, not only the agent? I can design and build it with you, 
 **[Online learning](https://youtu.be/JLzKulrWQlg)**<br>Drag the circles until the waves match.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <kbd>[![Concept with sample data: a new route is drawn around a closed street](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-delivery.gif)](https://youtu.be/jf4Qw9CqLkI)</kbd>
 
 **[Delivery tracking](https://youtu.be/jf4Qw9CqLkI)**<br>Send a van around a closed street, and everyone sees the new times.
+
+</td>
+<td width="50%" valign="top">
+
+<kbd>[![Concept with sample data: two sliders move and the revenue forecast grows](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/saas-analytics.gif)](https://youtu.be/sDuKspY97c4)</kbd>
+
+**[Subscription analytics](https://youtu.be/sDuKspY97c4)**<br>Move two sliders, and next year's revenue follows.
 
 </td>
 </tr>
