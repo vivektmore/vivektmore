@@ -59,7 +59,7 @@ An MCP server that lets Claude work on a shop's orders safely: scoped keys, a tw
 <td width="50%" valign="top">
 
 ### [Swanvik Policy Desk](https://github.com/vivektmore/policydesk-rag)
-Answers staff questions only from company policy, cites the exact source, and says so when the answer isn't there. Quality is measured, not guessed.
+Answers tenant and staff questions only from company policy, cites the exact source, and says so when the answer isn't there. Quality is measured, not guessed.
 
 <kbd>[![A pet deposit question is answered with a citation; a question the policies do not cover is refused](https://raw.githubusercontent.com/vivektmore/vivektmore/main/assets/policydesk.gif)](https://youtu.be/glAZVies8Yc)</kbd>
 
@@ -271,6 +271,7 @@ Need the whole product, not only the agent? I can design and build it with you, 
 **[Hiring board](https://youtu.be/MJIZQXD_2yo)**<br>Must-haves marked in the text, names hidden for a fairer first look.
 
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
